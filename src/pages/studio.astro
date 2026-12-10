@@ -1,0 +1,11 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import S01Section from "@/components/sections/studio/S01Section.astro";
+import S02SectionForRounded from "@/components/sections/studio/S02SectionForRounded.astro";
+import S03Section from "@/components/sections/studio/S03Section.astro";
+import S04Footer from "@/components/sections/studio/S04Footer.astro";
+---
+<Layout route="/studio" title="Studio" description="">
+<div class="page-content"><Navigation cls="navigation-main w-nav" /><div class="top-content"><div class="hero"><div class="tv-dots"></div><div class="overlay-bacground second"></div><div class="logo-bottom sec"><div id="w-node-f30f8c95-b575-01f3-ce71-aa2bb04726c7-774053d7"><h1 class="main-title-page third">Innovative spaces. Practical design. Sustainable thinking.</h1></div></div></div></div><S01Section /><S02SectionForRounded /><S03Section /><section class="section-logo"><div class="container with-vh"><div class="small-text">Trusted by businesses around the world</div><div><div class="w-layout-grid logo-grid-list"><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2.webp" width="60"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-4.webp" width="100"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-1.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-3.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2-2.webp" width="110"/></div></div></div></section><S04Footer /></div>
+</Layout>

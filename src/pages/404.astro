@@ -1,0 +1,12 @@
+---
+/**
+ * 404 (patch, 2026-11-14): the original template's own 404 page (live /404), same markup, classes and interactions;
+ * shared parts come from src/components/shared/. Hosts serve dist/404.html for unknown URLs.
+ */
+import Layout from "@/layouts/Layout.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import Footer from "@/components/shared/Footer.astro";
+---
+<Layout route="/404" pageId="69834f34600b8e51774053d5" title="Not Found" description="">
+<div class="page-content"><Navigation cls="navigation-main w-nav" /><div class="utility-page-wrap"><div class="utility-page-content"><img alt="" src="/assets/images/error.svg" width="120"/><h2 class="_404-title">404 Not Found</h2><div class="margin-20"><div class="subhead">The page you are looking for doesn't exist or has been moved</div></div><div class="margin-30"><div><a class="button w-button" href="/">Back to Home</a></div></div></div></div><Footer cls="footer" /></div>
+</Layout>

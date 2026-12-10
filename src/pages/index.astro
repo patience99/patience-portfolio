@@ -1,0 +1,20 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import Footer from "@/components/shared/Footer.astro";
+import ListPostsA4ff5c from "@/components/cms/ListPostsA4ff5c.astro";
+import ListServicesAfca0c from "@/components/cms/ListServicesAfca0c.astro";
+import Navigation from "@/components/shared/Navigation.astro";
+import S01TopContent from "@/components/sections/home/S01TopContent.astro";
+import S02Section from "@/components/sections/home/S02Section.astro";
+import S03CategoryTicket from "@/components/sections/home/S03CategoryTicket.astro";
+import S04HeroWrapper from "@/components/sections/home/S04HeroWrapper.astro";
+import S05SectionOverflow from "@/components/sections/home/S05SectionOverflow.astro";
+const all_posts = (await getCollection("posts", (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const all_services = (await getCollection("services", (p) => !p.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const list0 = all_services.slice(0, 4);
+const list1 = all_posts.slice(0, 3);
+---
+<Layout route="/" title="" description="">
+<div class="page-content"><Navigation cls="navigation-main w-nav" /><S01TopContent /><section class="section-logo"><div class="container with-vh"><div class="small-text">Trusted by businesses around the world</div><div><div class="w-layout-grid logo-grid-list"><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2.webp" width="60"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-4.webp" width="100"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-1.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-3.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2-2.webp" width="110"/></div></div></div></section><S02Section /><S03CategoryTicket /><S04HeroWrapper /><div class="second-wrapper"><section class="section-portfolio" id="start"><ListServicesAfca0c items={list0} /></section><section class="section-logo"></section><S05SectionOverflow /><div class="top-content" data-w-id="34e80fbe-6ca9-50f2-8ae6-ad3b8866774f"><div class="hero second"><div class="overlay-bacground"></div><div class="logo-bottom"><div id="w-node-_723cae94-e734-fe66-c269-741d30321134-774053cd"><img style="aspect-ratio:612/113" alt="" class="main-logo white" loading="lazy" src="/assets/images/logo.webp" width="100"/><h1 class="main-title-page third">Elegance in every line. Meaning in every story.</h1><div class="margin-20"><a class="button-line w-inline-block" href="/studio"><div>contact</div><div class="line-bottom"></div></a></div></div></div></div></div><section class="section for-rounded"><div class="section-rounded gray"><div class="container"><div><div class="main-grid"><div class="small-text" id="w-node-_63770349-b775-092c-8614-f5330d7b086e-774053cd">Latest News</div><h2 class="main-title-page second" id="w-node-_63770349-b775-092c-8614-f5330d7b0870-774053cd">Recent developments in modern architecture.</h2></div><div class="margin-60"><ListPostsA4ff5c items={list1} /></div></div></div></div></section><Footer cls="footer" /></div></div>
+</Layout>

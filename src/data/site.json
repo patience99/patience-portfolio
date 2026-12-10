@@ -1,0 +1,11 @@
+{
+ "siteId": "69834f34600b8e51774053ed",
+ "favicon": "/assets/images/logo-small.jpg",
+ "touchIcon": "/assets/images/logo.png",
+ "bodyClass": "",
+ "cms": {
+  "/service/": "services",
+  "/post/": "posts",
+  "/product/": "products"
+ }
+}

@@ -1,0 +1,8 @@
+---
+/** CMS list (services): the original first item is the template for every entry. */
+import type { CollectionEntry } from "astro:content";
+interface Props { items: CollectionEntry<"services">[] }
+const { items } = Astro.props;
+---
+<div class="w-dyn-list"><div class="collection-list-2 w-dyn-items" role="list">{items.map((p, idx) => (<div class="portfolio-item w-dyn-item" role="listitem" style={`background-image:url("${p.data.hero}")`}><div class="overlay-bacground second"></div><div class="service-main"><div class="grid-2-column r"><div id="w-node-dbdd5659-2e4e-5c54-e572-6801dd3ba7ee-774053cd"><div class="flex-number"><div>{idx + 1}</div><div class="lighter">/</div><div>{items.length}</div></div></div></div></div><div class="service-main b"><div class="grid-2-column no-pd"><div id="w-node-be44dc3f-9e2f-e3a7-bf79-5980fd5394f8-774053cd"><div class="service-content"><div class="top-text second">{p.data.title}</div></div></div><div id="w-node-be44dc3f-9e2f-e3a7-bf79-5980fd5394fb-774053cd"><a class="button-line w-inline-block" href={`/service/${p.id}/`}><div>View Project</div><div class="line-bottom"></div></a></div></div></div><div class="tv-dots"></div></div>))}</div>{items.length === 0 && (<div class="w-dyn-empty"><div>No items found.</div></div>)}</div>
+

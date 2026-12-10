@@ -1,0 +1,12 @@
+---
+/** CMS list (posts): the original first item is the template for every entry. */
+import type { CollectionEntry } from "astro:content";
+interface Props { items: CollectionEntry<"posts">[] }
+const { items } = Astro.props;
+---
+<div class="w-dyn-list"><div class="blog-grid-second w-dyn-items" role="list">{items.map((p, idx) => (<div class="w-dyn-item" role="listitem"><a class="blog-wrapper w-inline-block" href={`/post/${p.id}/`}><div class="button-icon-main"><div class="buton-icon-svg w-embed"><svg fill="none" height="100%" viewBox="0 0 24 24" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg></div><div class="buton-icon-svg is-absolute w-embed"><svg fill="none" height="100%" viewBox="0 0 24 24" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg></div></div><div class="blog-wrap auto" data-w-id="0e391b27-0134-8397-3149-16d525306231"><img alt="" class="paralax-image relative" fetchpriority={idx === 0 ? "high" : undefined} height="1440" loading={idx === 0 ? "eager" : "lazy"} sizes={(p.data.cards?.["8eecaa:paralax-image-relative"] ?? Object.entries(p.data.cards ?? {}).find(([k]) => k.endsWith(":paralax-image-relative"))?.[1])?.sizes} src={(p.data.cards?.["8eecaa:paralax-image-relative"] ?? Object.entries(p.data.cards ?? {}).find(([k]) => k.endsWith(":paralax-image-relative"))?.[1])?.src} srcset={(p.data.cards?.["8eecaa:paralax-image-relative"] ?? Object.entries(p.data.cards ?? {}).find(([k]) => k.endsWith(":paralax-image-relative"))?.[1])?.srcset} style="height:auto" width="1920"/></div><div class="margin-15"><div class="data-flex-main"><div class="data-inside-main"><p class="data-text">{p.data.date}</p></div></div></div><div class="margin-15"><div>{p.data.title}</div></div></a></div>))}</div>{items.length === 0 && (<div class="w-dyn-empty"><div>No items found.</div></div>)}</div>
+
