@@ -23,10 +23,10 @@ export interface ThemeConfig {
 }
 
 export const theme: ThemeConfig = {
-  siteUrl: "https://structa-astro.flowmance.com",
-  siteName: "Structa",
-  homeTitle: "Structa - Architecture & Design Studio",
-  description: "Structa is an architecture and design studio theme with services, design packages, a blog and a studio page.",
+  siteUrl: "https://patience-parrott-portfolio",
+  siteName: "Patience Parrott's Portfolio",
+  homeTitle: "Patience Parrott - A Web Growth Strategist Portfolio",
+  description: "Patience Parrott's web growth strategist portfolio, featuring examples, case studies, contact information for freelancing, and more.",
   smoothScroll: false,
   lenis: { lerp: 0.1, wheelMultiplier: 1 },
   buyUrl: "",
