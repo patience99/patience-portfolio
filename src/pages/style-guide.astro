@@ -7,3 +7,32 @@ import S02Footer from "@/components/sections/style-guide/S02Footer.astro";
 <Layout route="/style-guide" title="Style Guide" description="">
 <div class="page-content"><Navigation cls="navigation-main w-nav" /><S01SectionForCheckout /><S02Footer /></div>
 </Layout>
+:root {
+  --accent-red: #c80700;
+  --accent-red-hover: #C80700;
+  --accent-red-soft: rgba(177, 91, 88, 0.12);
+}
+
+/* Accent-only uses: borders, icons, dots, and hover states */
+.navigation-link-animation:hover .navigation-text-2,
+.navigation-link-animation:focus-visible .navigation-text-2 {
+  color: var(--accent-red);
+}
+
+.navigation-link-animation:hover .navigation-circle,
+.navigation-link-animation:focus-visible .navigation-circle {
+  border-color: var(--accent-red);
+  box-shadow: inset 0 0 0 2px var(--accent-red-soft);
+}
+
+[class*="dot"],
+[class*="bullet"],
+.w-nav-dot.w-active {
+  background-color: var(--accent-red);
+}
+
+a:hover svg,
+button:hover svg,
+[class*="btn"]:hover {
+  border-color: var(--accent-red-hover);
+}
