@@ -18,3 +18,71 @@ const list1 = all_posts.slice(0, 3);
 <Layout route="/" title="" description="">
 <div class="page-content"><Navigation cls="navigation-main w-nav" /><S01TopContent /><section class="section-logo"><div class="container with-vh"><div class="small-text">Trusted by businesses around the world</div><div><div class="w-layout-grid logo-grid-list"><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2.webp" width="60"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-4.webp" width="100"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-1.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-3.webp" width="80"/><img style="aspect-ratio:600/600" alt="" class="logo-client" height="Auto" loading="lazy" src="/assets/images/logo-2-2.webp" width="110"/></div></div></div></section><S02Section /><S03CategoryTicket /><S04HeroWrapper /><div class="second-wrapper"><section class="section-portfolio" id="start"><ListServicesAfca0c items={list0} /></section><section class="section-logo"></section><S05SectionOverflow /><div class="top-content" data-w-id="34e80fbe-6ca9-50f2-8ae6-ad3b8866774f"><div class="hero second"><div class="overlay-bacground"></div><div class="logo-bottom"><div id="w-node-_723cae94-e734-fe66-c269-741d30321134-774053cd"><img style="aspect-ratio:612/113" alt="" class="main-logo white" loading="lazy" src="/assets/images/logo.webp" width="100"/><h1 class="main-title-page third">Elegance in every line. Meaning in every story.</h1><div class="margin-20"><a class="button-line w-inline-block" href="/studio"><div>contact</div><div class="line-bottom"></div></a></div></div></div></div></div><section class="section for-rounded"><div class="section-rounded gray"><div class="container"><div><div class="main-grid"><div class="small-text" id="w-node-_63770349-b775-092c-8614-f5330d7b086e-774053cd">Latest News</div><h2 class="main-title-page second" id="w-node-_63770349-b775-092c-8614-f5330d7b0870-774053cd">Recent developments in modern architecture.</h2></div><div class="margin-60"><ListPostsA4ff5c items={list1} /></div></div></div></div></section><Footer cls="footer" /></div></div>
 </Layout>
+<section class="hero-section">
+  <div class="hero-inner">
+    <h1 class="hero-name">
+      <span class="name-swoosh-wrap">
+        <span class="hero-name-red">Patience Parrott</span>
+        <svg
+          class="hero-swoosh"
+          viewBox="0 0 320 26"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M4 20C86 7 205 5 316 17"
+            stroke="#FF0800"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M48 24C135 15 224 15 294 22"
+            stroke="#FF0800"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            opacity="0.65"
+          />
+        </svg>
+      </span>
+    </h1>
+
+    <p class="hero-subheadline">Web Growth Strategist and Marketer</p>
+
+    <a class="hero-cta" href="/portfolio">
+      I build SEO, AEO, UX, and Conversion Systems — Learn More!
+    </a>
+  </div>
+</section>
+
+<style is:global>
+  .hero-name-red {
+    color: #FF0800;
+  }
+
+  .name-swoosh-wrap {
+    position: relative;
+    display: inline-block;
+  }
+
+  .hero-swoosh {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    margin-top: 6px;
+  }
+
+  .hero-cta {
+    display: inline-block;
+    border: 1.5px solid #FF0800;
+    padding: 0.85rem 1.25rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .hero-cta:hover,
+  .hero-cta:focus-visible {
+    background-color: #C80700;
+    border-color: #C80700;
+    color: #F7F4EE;
+  }
+</style>
