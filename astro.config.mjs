@@ -7,6 +7,7 @@ import { theme } from "./src/theme.config.ts";
 export default defineConfig({
   // Your live URL. Used for canonical links, Open Graph tags and the sitemap.
   site: theme.siteUrl,
+  base: "/patience-portfolio",
   output: "static",
   trailingSlash: "ignore",
   // Inline the CSS (no render-blocking stylesheet request).
